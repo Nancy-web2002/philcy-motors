@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - PHILCY MOTORS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .about-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(10,14,39,0.7), rgba(10,14,39,0.9)), 
+                        url('https://images.unsplash.com/photo-1562911791-c7a97b729ec5?w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .about-hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(3rem, 6vw, 5rem);
+            background: linear-gradient(135deg, var(--accent-gold), var(--accent-silver));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .story-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .story-image {
+            width: 100%;
+            height: 500px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .story-content h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .story-content p {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .values-section {
+            background: var(--secondary-dark);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .value-card {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .value-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .value-card h3 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--accent-gold);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .team-section {
+            background: var(--primary-dark);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .team-card {
+            background: var(--secondary-dark);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: var(--transition-slow);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-gold);
+        }
+
+        .team-image {
+            width: 100%;
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .team-info {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .team-name {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-role {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-section {
+            background: linear-gradient(180deg, var(--secondary-dark), var(--primary-dark));
+        }
+
+        .timeline {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: var(--accent-gold);
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-content {
+            flex: 1;
+            padding: 2rem;
+            background: var(--secondary-dark);
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            margin: 0 2rem;
+        }
+
+        .timeline-year {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--accent-gold);
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 968px) {
+            .story-section {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 0;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(odd) {
+                flex-direction: column;
+            }
+
+            .timeline-content {
+                margin: 0 0 0 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">PHILCY</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="inventory.html">INVENTORY</a></li>
+            <li><a href="about.html" class="active">ABOUT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div>
+            <h1>ABOUT PHILCY MOTORS</h1>
+            <p style="color: var(--text-secondary); font-size: 1.4rem; margin-top: 1rem;">15 Years of Automotive Excellence</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section>
+        <div class="story-section fade-in">
+            <div class="story-image" style="background-image: url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80');"></div>
+            <div class="story-content">
+                <h2>Our Story</h2>
+                <p>Founded in 2011, Philcy Motors emerged from a passion for exceptional automobiles and a commitment to redefining the luxury car buying experience.</p>
+                <p>What started as a boutique dealership in has evolved into one of the premier destinations for discerning automotive enthusiasts across the nation.</p>
+                <p>Our journey has been driven by an unwavering dedication to quality, authenticity, and customer satisfaction. Every vehicle in our collection is meticulously selected and thoroughly inspected to meet our exacting standards.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="values-section">
+        <h2 class="section-title fade-in">OUR VALUES</h2>
+        <p class="section-subtitle fade-in">The principles that drive everything we do</p>
+
+        <div class="values-grid">
+            <div class="value-card fade-in">
+                <div class="value-icon">🎯</div>
+                <h3>Excellence</h3>
+                <p style="color: var(--text-secondary);">We pursue perfection in every detail, from vehicle selection to customer service.</p>
+            </div>
+
+            <div class="value-card fade-in">
+                <div class="value-icon">🤝</div>
+                <h3>Integrity</h3>
+                <p style="color: var(--text-secondary);">Transparency and honesty form the foundation of every transaction.</p>
+            </div>
+
+            <div class="value-card fade-in">
+                <div class="value-icon">💡</div>
+                <h3>Innovation</h3>
+                <p style="color: var(--text-secondary);">We embrace cutting-edge technology to enhance the buying experience.</p>
+            </div>
+
+            <div class="value-card fade-in">
+                <div class="value-icon">❤️</div>
+                <h3>Passion</h3>
+                <p style="color: var(--text-secondary);">Our love for automobiles drives us to curate an exceptional collection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline-section">
+        <h2 class="section-title fade-in">OUR JOURNEY</h2>
+        <p class="section-subtitle fade-in">Milestones that shaped Philcy Motors</p>
+
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-content">
+                    <div class="timeline-year">2011</div>
+                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">The Beginning</h3>
+                    <p style="color: var(--text-secondary);">Philcy Motors opens its doors in with a curated collection of 20 premium vehicles.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-content">
+                    <div class="timeline-year">2015</div>
+                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Expansion</h3>
+                    <p style="color: var(--text-secondary);">We expand our showroom and establish partnerships with world-renowned automotive brands.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-content">
+                    <div class="timeline-year">2019</div>
+                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Digital Innovation</h3>
+                    <p style="color: var(--text-secondary);">Launch of our cutting-edge online platform, bringing the showroom experience to customers worldwide.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-content">
+                    <div class="timeline-year">2023</div>
+                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Sustainability Focus</h3>
+                    <p style="color: var(--text-secondary);">Introduction of our premium electric and hybrid vehicle collection.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item fade-in">
+                <div class="timeline-content">
+                    <div class="timeline-year">2026</div>
+                    <h3 style="color: var(--accent-gold); margin-bottom: 1rem;">Industry Leader</h3>
+                    <p style="color: var(--text-secondary);">Recognized as one of the top luxury automotive dealerships in Africa .</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="team-section">
+        <h2 class="section-title fade-in">MEET OUR TEAM</h2>
+        <p class="section-subtitle fade-in">Expert professionals dedicated to your satisfaction</p>
+
+        <div class="team-grid">
+            <div class="team-card fade-in">
+                <div class="team-image" style="background-image: url('https://media.istockphoto.com/id/1303539296/photo/one-businesswoman-in-profile-looking-at-the-camera.webp?a=1&b=1&s=612x612&w=0&k=20&c=Hftw8P9yHjBdsFlmRLKC8XfdfS4QXHDRAMYBX4itOYs=');"></div>
+                <div class="team-info">
+                    <h3 class="team-name">Nancy Aries </h3>
+                    <p class="team-role">Founder & CEO</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">25 years in luxury automotive sales</p>
+                </div>
+            </div>
+
+            <div class="team-card fade-in">
+                <div class="team-image" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80');"></div>
+                <div class="team-info">
+                    <h3 class="team-name">Sarah Chen</h3>
+                    <p class="team-role">Sales Director</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Expert in premium vehicle acquisition</p>
+                </div>
+            </div>
+
+            <div class="team-card fade-in">
+                <div class="team-image" style="background-image: url('https://images.unsplash.com/photo-1543610892-0b1f7e6d8ac1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGF2YXRhcnxlbnwwfHwwfHx8MA%3D%3D');"></div>
+                <div class="team-info">
+                    <h3 class="team-name">James Anthony</h3>
+                    <p class="team-role">Service Manager</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Certified master technician</p>
+                </div>
+            </div>
+
+            <div class="team-card fade-in">
+                <div class="team-image" style="background-image: url('https://plus.unsplash.com/premium_photo-1689551670902-19b441a6afde?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZmFjZSUyMHdvbWFufGVufDB8fDB8fHww');"></div>
+                <div class="team-info">
+                    <h3 class="team-name">Mary Jane </h3>
+                    <p class="team-role">Finance Specialist</p>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">15 years in automotive finance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content fade-in">
+            <h2>Ready to Join Our Story?</h2>
+            <p>Experience the Philcy Motors difference</p>
+            <a href="contact.html" class="cta-button-alt">GET IN TOUCH</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <div class="footer-logo">PHILCY MOTORS</div>
+                <p>Engineering Excellence, Driving Perfection</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">💼</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="inventory.html">Inventory</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Services</h4>
+                <div class="footer-links">
+                    <a href="services.html">Financing</a>
+                    <a href="services.html">Trade-In</a>
+                    <a href="services.html">Maintenance</a>
+                    <a href="services.html">Insurance</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="tel:+2349160405888">+234 (916) 040-5888</a>
+                    <a href="mailto:info@philcymotors.com">info@philcymotors.com</a>
+                    <a href="#">123 Luxury Lane, Nigeria</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Philcy Motors. All rights reserved.</p>
+            <div class="footer-links-bottom">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

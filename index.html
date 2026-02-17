@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHILCY MOTORS - Premium Automotive Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">PHILCY</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text">Loading Excellence...</p>
+        </div>
+    </div>
+
+    <div class="bg-animation"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">PHILCY</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">HOME</a></li>
+            <li><a href="inventory.html">INVENTORY</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&q=80');">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-text="PHILCY MOTORS">PHILCY MOTORS</h1>
+                    <p class="hero-subtitle">Engineering Excellence, Driving Perfection</p>
+                    <a href="inventory.html" class="cta-button">
+                        <span>EXPLORE COLLECTION</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1920&q=80');">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-text="LUXURY REDEFINED">LUXURY REDEFINED</h1>
+                    <p class="hero-subtitle">Experience Unmatched Comfort & Performance</p>
+                    <a href="inventory.html" class="cta-button">
+                        <span>VIEW LUXURY CARS</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=1920&q=80');">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-text="ELECTRIC FUTURE">ELECTRIC FUTURE</h1>
+                    <p class="hero-subtitle">Zero Emissions, Infinite Possibilities</p>
+                    <a href="inventory.html" class="cta-button">
+                        <span>DISCOVER ELECTRIC</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev" id="prevSlide">‹</button>
+            <button class="slider-btn next" id="nextSlide">›</button>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- Featured Cars Section -->
+    <section id="featured" class="featured-section">
+        <h2 class="section-title fade-in">FEATURED VEHICLES</h2>
+        <p class="section-subtitle fade-in">Handpicked Excellence from Our Premium Collection</p>
+
+        <div class="featured-grid" id="featuredGrid">
+            <!-- Featured cars will be inserted here by JavaScript -->
+        </div>
+
+        <div class="view-all-container fade-in">
+            <a href="inventory.html" class="view-all-btn">VIEW ALL INVENTORY</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <h2 class="section-title fade-in">WHY CHOOSE PHILCY</h2>
+        <p class="section-subtitle fade-in">Excellence in Every Detail</p>
+
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🏆</div>
+                <h3>Premium Selection</h3>
+                <p>Curated collection of the world's finest automobiles</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🔒</div>
+                <h3>Certified Quality</h3>
+                <p>Every vehicle undergoes rigorous inspection</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">💎</div>
+                <h3>Luxury Experience</h3>
+                <p>White-glove service from start to finish</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast Delivery</h3>
+                <p>Get your dream car delivered to your doorstep</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <h2 class="section-title fade-in">CLIENT TESTIMONIALS</h2>
+        <p class="section-subtitle fade-in">What Our Customers Say</p>
+
+        <div class="testimonials-container">
+            <div class="testimonial-card fade-in">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Absolutely phenomenal experience! The team at Philcy Motors went above and beyond to find me the perfect vehicle. Professional, knowledgeable, and incredibly passionate about cars."</p>
+                <div class="testimonial-author">
+                    <h4>Michael Ayo</h4>
+                    <span>Phantom GT-R Owner</span>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"The luxury experience I received was unmatched. From test drive to delivery, every detail was perfect. My Nexus S-Class is a dream come true!"</p>
+                <div class="testimonial-author">
+                    <h4>Sarah Williams</h4>
+                    <span>Nexus S-Class Owner</span>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"I was skeptical about electric vehicles, but the Volt E-Sport changed my mind completely. Philcy Motors made the transition seamless and exciting!"</p>
+                <div class="testimonial-author">
+                    <h4>David Rodriguez</h4>
+                    <span>Volt E-Sport Owner</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-card fade-in">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Vehicles Sold</div>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-label">Customer Satisfaction</div>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number" data-target="15">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card fade-in">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Premium Brands</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section fade-in">
+        <div class="newsletter-content">
+            <h2>STAY UPDATED</h2>
+            <p>Subscribe to receive exclusive offers and new arrivals</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">SUBSCRIBE</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">PHILCY MOTORS</div>
+                <p>Engineering Excellence, Driving Perfection</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="inventory.html">Inventory</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="#">Financing</a></li>
+                    <li><a href="#">Trade-In</a></li>
+                    <li><a href="#">Test Drive</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>📍 123 Luxury Drive,  Nigeria</li>
+                    <li>📞 +234 (916) 040-5888</li>
+                    <li>✉️ info@philcymotors.com</li>
+                    <li>🕒 Mon-Sat: 9AM-8PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Philcy Motors. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
